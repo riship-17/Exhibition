@@ -1,0 +1,2 @@
+find-v5.onnx, read-v5.onnx and letters-v5.txt: PaddleOCR PP-OCRv5 mobile models, Copyright PaddlePaddle Authors, Apache License 2.0. ONNX conversion from ppu-paddle-ocr-models.
+ort-wasm-simd-threaded.wasm: ONNX Runtime Web 1.31.1, Copyright Microsoft Corporation, MIT License.

@@ -1,0 +1,35 @@
+{
+  "name": "stallcard",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "typecheck": "tsc --noEmit",
+    "build": "bun tools/migrate.ts && vite build"
+  },
+  "dependencies": {
+    "@fontsource-variable/anek-devanagari": "5.3.1",
+    "@fontsource-variable/anek-gujarati": "5.3.1",
+    "@fontsource-variable/anek-latin": "5.3.1",
+    "@libsql/client": "0.18.0",
+    "@tanstack/react-query": "5.101.2",
+    "@tanstack/react-router": "1.170.17",
+    "@tanstack/react-start": "1.168.27",
+    "@vercel/blob": "3.0.1",
+    "onnxruntime-web": "1.31.1",
+    "qrcode-generator": "1.4.4",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "4.20260702.1",
+    "@types/node": "22.20.0",
+    "@types/react": "19.2.15",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.2.0",
+    "nitro": "3.0.260429-beta",
+    "typescript": "5.9.3",
+    "vite": "7.3.6"
+  }
+}
